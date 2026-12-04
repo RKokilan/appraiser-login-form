@@ -1,6 +1,7 @@
 const ALLOWED_CUSTOMERS = [
   { name: 'kokilan', mobile: '7373254532' },
-  { name: 'babu', mobile: '9443526661' }
+  { name: 'babu', mobile: '9443526661' },
+  { name: 'aaron', mobile: '8807190844' }
 ];
 
 let branchEditable = false;

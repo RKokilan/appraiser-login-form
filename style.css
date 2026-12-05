@@ -495,17 +495,23 @@ tfoot td {
   .branch-line,
   .branch-line input,
   .branch-line span,
-  .place-line,
-  .place-line input,
-  .place-line span,
   #branchName,
-  #branchCode,
-  #footerBranchName,
-  #footerBranchCode {
+  #branchCode {
     font-size: 15px !important;
     font-weight: 800 !important;
     border-bottom: none !important;
   }
+
+  .place-line,
+  .place-line input,
+  .place-line span,
+  #footerBranchName,
+  #footerBranchCode {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    border-bottom: none !important;
+  }
+
 
   .rates-row input {
     border-bottom: none !important;
